@@ -10,6 +10,8 @@ const openai = new OpenAI({
 });
 
  const askAI = async (question)=> {
+   console.log('the quesetion ', question)
+
   const completion = await openai.chat.completions.create({
     model: process.env.OP_MODEL || 'allenai/molmo-2-8b:free',
     messages: [
